@@ -220,6 +220,7 @@ p {
 
 .label_text {
     font-size: 14px;
+    font-stretch: 87.5%;
     font-width: 87.5%;
 }
 
