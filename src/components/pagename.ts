@@ -1,5 +1,6 @@
 const pageNames: Record<string, string>[] = [
     {pageUrl: "/phigros", pageName: "Phigros", description: "Ranking score", platform: "mobile"},
+    {pageUrl: "/maimai-dx", pageName: "maimai DX", description: "DX Rating", platform: "arcade"},
 ]
 
 function getPageName(pageUrl: string): string {

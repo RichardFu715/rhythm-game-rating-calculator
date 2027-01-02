@@ -4,7 +4,9 @@ import './App.css'
 import Home from "./pages/home.tsx"
 import About from "./pages/about.tsx"
 import NotFound from "./pages/notfound.tsx";
+
 import Phigros from "./pages/phigros.tsx";
+import MaimaiDX from "./pages/maimai-dx.tsx";
 
 function App() {
 
@@ -14,6 +16,7 @@ function App() {
                 <Route index element={<Home />} />
                 <Route path="/about" element={<About />} />
                 <Route path="/phigros" element={<Phigros />} />
+                <Route path="/maimai-dx" element={<MaimaiDX />} />
                 <Route path="*" element={<NotFound />} />
             </Route>
         </Routes>
