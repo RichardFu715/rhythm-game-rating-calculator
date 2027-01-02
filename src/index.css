@@ -9,6 +9,8 @@
     --hover-translucent-bg-color: #b0b0b03f;
     --accent-color: #038387;
     --accent-bg-color: #8ecacf;
+    --error-color: #a01008;
+    --default-font-family: "Saira", system-ui;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -23,6 +25,7 @@
         --hover-translucent-bg-color: #6060603f;
         --accent-color: #8ecacf;
         --accent-bg-color: #038387;
+        --error-color: #e06460;
     }
 }
 
@@ -45,7 +48,7 @@
 html {
     margin: 0;
     padding: 0;
-    font-family: "Saira", system-ui, sans-serif;
+    font-family: var(--default-font-family), sans-serif;
     background-color: var(--bg-color);
     color: var(--primary-text-color);
 }
@@ -67,7 +70,7 @@ input {
     border-width: 2px;
     background-color: var(--secondary-bg-color);
     color: var(--primary-text-color);
-    font-family: "Saira", system-ui, sans-serif;
+    font-family: var(--default-font-family), sans-serif;
     font-size: 16px;
     margin: 4px;
 }
@@ -100,6 +103,10 @@ hr {
 
 .accent {
     color: var(--accent-color);
+}
+
+.error {
+    color: var(--error-color);
 }
 
 .compact_card {
