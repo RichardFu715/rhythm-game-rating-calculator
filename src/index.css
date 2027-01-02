@@ -122,6 +122,30 @@ hr {
     background-color: var(--hover-bg-color);
 }
 
+.switch_button {
+    background-color: transparent;
+    border: none;
+    font-family: var(--default-font-family), sans-serif;
+    font-size: 16px;
+    color: var(--primary-text-color);
+    padding: 4px 1px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.switch_button_checkbox_checked {
+    color: var(--accent-color);
+}
+
+.switch_button_checkbox_unchecked {
+    color: var(--tertiary-text-color);
+}
+
+.switch_button_checkbox_unchecked:hover {
+    color: var(--secondary-text-color);
+}
+
 .site_side_menu_bg {
     background-color: color-mix(var(--secondary-bg-color) 50%, transparent);
 }
